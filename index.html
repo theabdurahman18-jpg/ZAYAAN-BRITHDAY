@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Happy Birthday Mohammed Zayaan! Celebrate with interactive games, photos, videos, and more!">
+    <meta name="keywords" content="birthday, celebration, Zayaan, kids, party">
+    <meta name="author" content="Birthday Website">
+    <meta name="theme-color" content="#667eea">
+    <meta property="og:title" content="🎉 Happy Birthday Zayaan! 🎉">
+    <meta property="og:description" content="Join us in celebrating Mohammed Zayaan's 3rd Birthday!">
+    <meta property="og:type" content="website">
+    
+    <title>🎉 Happy Birthday Zayaan! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+    <!-- Background Music Player -->
+    <audio id="bgMusic" preload="none">
+        <source src="Kangal Neeye Official Video Song 4K _ G V Prakash Kumar _ Thamarai _ Muppozhudhum Un Karpanaigal.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Control Button -->
+    <button id="musicBtn" class="music-btn" title="Play Background Music">
+        🎵 Tap to Start
+    </button>
+
+    <!-- Page Navigation -->
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="video.html">🎬 Special Video</a>
+        <a href="gallery.html">🖼️ Photo Slideshow & Gallery</a>
+    </nav>
+
+    <!-- Confetti Container -->
+    <div id="confettiContainer" class="confetti-container"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="glow-text">🎉 ZAYAAN IS 3 🎉</h1>
+            <p class="subtitle">Happy Birthday Mohammed Zayaan</p>
+
+            <div class="floating-shapes">
+                <div class="shape shape-1">🎈</div>
+                <div class="shape shape-2">🎂</div>
+                <div class="shape shape-3">🎁</div>
+                <div class="shape shape-4">⭐</div>
+                <div class="shape shape-5">🎊</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section class="video-section">
+        <h2 class="section-title">🎬 Special Video</h2>
+        <div class="video-container">
+            <video id="videoPlayer" controls>
+                <source src="new_final_special_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </section>
+
+    <!-- SLIDESHOW SECTION -->
+    <section class="slideshow-section">
+        <h2 class="section-title">📸 Photo Slideshow</h2>
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="z1.jpeg" alt="Birthday Photo 1">
+            </div>
+            <div class="slide fade">
+                <img src="z2.jpeg" alt="Birthday Photo 2">
+            </div>
+            <div class="slide fade">
+                <img src="z3.jpeg" alt="Birthday Photo 3">
+            </div>
+            <div class="slide fade">
+                <img src="z4.jpeg" alt="Birthday Photo 4">
+            </div>
+            <div class="slide fade">
+                <img src="z5.jpeg" alt="Birthday Photo 5">
+            </div>
+            <div class="slide fade">
+                <img src="z6.jpeg" alt="Birthday Photo 6">
+            </div>
+            <div class="slide fade">
+                <img src="z7.jpeg" alt="Birthday Photo 7">
+            </div>
+            <div class="slide fade">
+                <img src="z8.jpeg" alt="Birthday Photo 8">
+            </div>
+            <div class="slide fade">
+                <img src="z9.jpeg" alt="Birthday Photo 9">
+            </div>
+            <div class="slide fade">
+                <img src="z10.jpeg" alt="Birthday Photo 10">
+            </div>
+        </div>
+        <div class="slideshow-dots">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+            <span class="dot" onclick="currentSlide(6)"></span>
+            <span class="dot" onclick="currentSlide(7)"></span>
+            <span class="dot" onclick="currentSlide(8)"></span>
+            <span class="dot" onclick="currentSlide(9)"></span>
+            <span class="dot" onclick="currentSlide(10)"></span>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section">
+        <h2 class="section-title">🖼️ Photo Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openModal('z11.jpeg')">
+                <img src="z11.jpeg" alt="Gallery Photo 1">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z12.jpeg')">
+                <img src="z12.jpeg" alt="Gallery Photo 2">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z13.jpeg')">
+                <img src="z13.jpeg" alt="Gallery Photo 3">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z14.jpeg')">
+                <img src="z14.jpeg" alt="Gallery Photo 4">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z15.jpeg')">
+                <img src="z15.jpeg" alt="Gallery Photo 5">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z16.jpeg')">
+                <img src="z16.jpeg" alt="Gallery Photo 6">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z17.jpeg')">
+                <img src="z17.jpeg" alt="Gallery Photo 7">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z18.jpeg')">
+                <img src="z18.jpeg" alt="Gallery Photo 8">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z19.jpeg')">
+                <img src="z19.jpeg" alt="Gallery Photo 9">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('z20.jpeg')">
+                <img src="z20.jpeg" alt="Gallery Photo 10">
+                <div class="gallery-overlay">Click to View</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL FOR GALLERY -->
+    <div id="modal" class="modal" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <img id="modalImage" src="" alt="Full Size Photo">
+        </div>
+    </div>
+
+    <!-- WISH SECTION -->
+    <section class="wish-section">
+        <h2 class="section-title">💌 Send Zayaan a Wish</h2>
+        <button class="wish-btn" onclick="sendWish()">
+            Send Zayaan a Wish 💌
+        </button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>🎂 Made with ❤️ for Mohammed Zayaan's 3rd Birthday! 🎉</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+    
+    <!-- Performance & SEO -->
+    <script>
+        // Preload critical resources
+        if ('link' in document) {
+            const preloadLinks = [
+                'Happ',
+                'video.mp4',
+                'img1.jpg',
+                'img2.jpg',
+                'img3.jpg'
+            ];
+        }
+    </script>
+</body>
+</html>

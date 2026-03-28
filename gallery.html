@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🖼️ Photo Slideshow & Gallery | Zayaan Birthday</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="video.html">🎬 Special Video</a>
+        <a href="gallery.html">🖼️ Photo Slideshow & Gallery</a>
+    </nav>
+
+    <section class="slideshow-section">
+        <h2 class="section-title">📸 Photo Slideshow</h2>
+        <div class="slideshow-container">
+            <div class="slide fade"><img src="z1.jpeg" alt="Birthday Photo 1"></div>
+            <div class="slide fade"><img src="z2.jpeg" alt="Birthday Photo 2"></div>
+            <div class="slide fade"><img src="z3.jpeg" alt="Birthday Photo 3"></div>
+            <div class="slide fade"><img src="z4.jpeg" alt="Birthday Photo 4"></div>
+            <div class="slide fade"><img src="z5.jpeg" alt="Birthday Photo 5"></div>
+        </div>
+        <div class="slideshow-dots">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <h2 class="section-title">🖼️ Photo Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openModal('z11.jpeg')"><img src="z11.jpeg" alt="Gallery Photo 1"><div class="gallery-overlay">Click to View</div></div>
+            <div class="gallery-item" onclick="openModal('z12.jpeg')"><img src="z12.jpeg" alt="Gallery Photo 2"><div class="gallery-overlay">Click to View</div></div>
+            <div class="gallery-item" onclick="openModal('z13.jpeg')"><img src="z13.jpeg" alt="Gallery Photo 3"><div class="gallery-overlay">Click to View</div></div>
+            <div class="gallery-item" onclick="openModal('z14.jpeg')"><img src="z14.jpeg" alt="Gallery Photo 4"><div class="gallery-overlay">Click to View</div></div>
+            <div class="gallery-item" onclick="openModal('z15.jpeg')"><img src="z15.jpeg" alt="Gallery Photo 5"><div class="gallery-overlay">Click to View</div></div>
+            <div class="gallery-item" onclick="openModal('z16.jpeg')"><img src="z16.jpeg" alt="Gallery Photo 6"><div class="gallery-overlay">Click to View</div></div>
+        </div>
+    </section>
+
+    <div id="modal" class="modal" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <img id="modalImage" src="" alt="Full Size Photo">
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
